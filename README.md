@@ -1,35 +1,35 @@
 # Predicting Customer Churn in the Telecommunication Industry 📉
 
-##  Overview
-[cite_start]The telecommunications industry is highly competitive, and retaining existing customers is significantly more cost-effective than acquiring new ones[cite: 41, 43]. [cite_start]The problem addressed in this project is the prediction of customer churn[cite: 45]. [cite_start]We aim to build a machine learning model that analyzes customer demographics, account information, and service usage to classify a customer as either "Likely to Churn" or "Likely to Stay"[cite: 46].
+## 📖 Overview
+The telecommunications industry is highly competitive, and retaining existing customers is significantly more cost-effective than acquiring new ones. The problem addressed in this project is the prediction of customer churn. We aim to build a machine learning model that analyzes customer demographics, account information, and service usage to classify a customer as either "Likely to Churn" or "Likely to Stay".
 
-##  Objectives
-* [cite_start]Perform Exploratory Data Analysis (EDA) to identify key factors driving churn[cite: 50].
-* [cite_start]Preprocess the data (handling missing values, encoding, and scaling)[cite: 51].
-* [cite_start]Address the class imbalance problem using SMOTE[cite: 52].
-* [cite_start]Build and compare multiple machine learning models to find the best fit for our business context[cite: 53].
+## 🎯 Objectives
+* Perform Exploratory Data Analysis (EDA) to identify key factors driving churn.
+* Preprocess the data (handling missing values, encoding, and scaling).
+* Address the class imbalance problem using SMOTE.
+* Build and compare multiple machine learning models to find the best fit for our business context.
 
-##  Dataset
-* [cite_start]**Source:** Kaggle (Telco Customer Churn)[cite: 56].
-* [cite_start]**Size:** 7,043 rows and 21 columns (20 predictors + 1 target variable)[cite: 58, 59].
-* [cite_start]**Target Variable:** `Churn` (Binary: "Yes" or "No")[cite: 60].
+## 📊 Dataset
+* **Source:** Kaggle (Telco Customer Churn).
+* **Size:** 7,043 rows and 21 columns (20 predictors + 1 target variable).
+* **Target Variable:** `Churn` (Binary: "Yes" or "No").
 
-##  Methodology & Preprocessing
-1. [cite_start]**Data Cleaning:** Handled missing values in the `TotalCharges` column and removed the irrelevant `customerID` column[cite: 66, 68].
-2. [cite_start]**Encoding:** Applied Label Encoding for the target variable and One-Hot Encoding for categorical features to avoid introducing an artificial order[cite: 70].
-3. [cite_start]**Scaling:** Used `StandardScaler` for numerical features (`tenure`, `MonthlyCharges`, `TotalCharges`)[cite: 71].
-4. [cite_start]**Handling Class Imbalance:** The dataset was heavily imbalanced (~73% No Churn vs. ~27% Yes Churn)[cite: 79]. [cite_start]We applied **SMOTE** (Synthetic Minority Over-sampling Technique) on the training data to prevent model bias[cite: 75, 80].
+## 🛠️ Methodology & Preprocessing
+1. **Data Cleaning:** Handled missing values in the `TotalCharges` column and removed the irrelevant `customerID` column.
+2. **Encoding:** Applied Label Encoding for the target variable and One-Hot Encoding for categorical features to avoid introducing an artificial order.
+3. **Scaling:** Used `StandardScaler` for numerical features (`tenure`, `MonthlyCharges`, `TotalCharges`).
+4. **Handling Class Imbalance:** The dataset was heavily imbalanced (~73% No Churn vs. ~27% Yes Churn). We applied **SMOTE** (Synthetic Minority Over-sampling Technique) on the training data to prevent model bias.
 
-##  Machine Learning Models
-[cite_start]We implemented and compared five supervised learning algorithms[cite: 88]:
-* [cite_start]Logistic Regression [cite: 89]
-* [cite_start]Decision Tree Classifier [cite: 93]
-* [cite_start]Random Forest Classifier [cite: 97]
-* [cite_start]Support Vector Machine (SVM) [cite: 101]
-* [cite_start]K-Nearest Neighbors (KNN) [cite: 104]
+## 🤖 Machine Learning Models
+We implemented and compared five supervised learning algorithms:
+* Logistic Regression
+* Decision Tree Classifier
+* Random Forest Classifier
+* Support Vector Machine (SVM)
+* K-Nearest Neighbors (KNN)
 
-##  Results & Performance
-Given the business context of identifying churning customers, **Recall** (Sensitivity) is the most critical metric. [cite_start]Missing a churner (False Negative) is more costly to the company than falsely flagging a loyal customer (False Positive)[cite: 110, 111].
+## 🏆 Results & Performance
+Given the business context of identifying churning customers, **Recall** (Sensitivity) is the most critical metric. Missing a churner (False Negative) is more costly to the company than falsely flagging a loyal customer (False Positive).
 
 | Model | Accuracy | Recall (Churn Class) | F1-Score |
 | :--- | :--- | :--- | :--- |
@@ -39,10 +39,10 @@ Given the business context of identifying churning customers, **Recall** (Sensit
 | **SVM** | ~76% | ~78% | ~0.63 |
 | **KNN** | ~71% | ~73% | ~0.57 |
 
-[cite_start]*Note: Data derived from the project's performance comparison[cite: 113].*
+*Note: Data derived from the project's performance comparison.*
 
-[cite_start]**Conclusion:** Logistic Regression and SVM achieved the highest Recall (~80%)[cite: 115]. [cite_start]**Logistic Regression** was chosen as the most suitable model for this specific problem due to its high Recall and computational efficiency[cite: 122]. [cite_start]Key drivers of churn identified include high monthly charges and short-term contracts[cite: 124].
+**Conclusion:** Logistic Regression and SVM achieved the highest Recall (~80%). **Logistic Regression** was chosen as the most suitable model for this specific problem due to its high Recall and computational efficiency. Key drivers of churn identified include high monthly charges and short-term contracts.
 
 ## 👥 Authors
-* [cite_start]Osama Alhasan [cite: 1]
-* [cite_start]Zaid Katout [cite: 1]
+* Osama Alhasan
+* Zaid Katout
